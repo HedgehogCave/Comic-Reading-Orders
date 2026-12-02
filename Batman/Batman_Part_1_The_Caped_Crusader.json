@@ -5,105 +5,126 @@
   "author": "Various",
   "cover": "https://cdn.imgchest.com/files/a82299887b1b.jpg",
   "chapters": {
-    "001": {
+    "1": {
       "title": "Batman Year One",
       "last_updated": "1782711841",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/ljyqpqdve72"
       }
     },
-    "002.1": {
-      "title": "Batman & the Monster Men #1",
+    "2": {
+      "title": "Catwoman: Her Sister's Keeper #1",
+      "last_updated": "1782711652",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgur/chapter/r0lFmoZ"
+      }
+    },
+    "3": {
+      "title": "Catwoman: Her Sister's Keeper #2",
+      "last_updated": "1782711652",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgur/chapter/TlOX4ze"
+      }
+    },
+    "4": {
+      "title": "Catwoman: Her Sister's Keeper #3",
+      "last_updated": "1782711652",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgur/chapter/WgaStN0"
+      }
+    },
+    "5": {
+      "title": "Catwoman: Her Sister's Keeper #4",
       "last_updated": "1782711652",
       "groups": {
         "SkywayOctane": "/proxy/api/imgur/chapter/qh7pcgq"
       }
     },
-    "002": {
+    "6": {
       "title": "Batman & the Monster Men #1",
       "last_updated": "1782711652",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/9ryd9zpxd7k"
       }
     },
-    "003": {
+    "7": {
       "title": "Batman & the Monster Men #2",
       "last_updated": "1782711654",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/ej7mpn29q7d"
       }
     },
-    "004": {
+    "8": {
       "title": "Batman & the Monster Men #3",
       "last_updated": "1782711650",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/6eyrk2dvk7p"
       }
     },
-    "005": {
+    "9": {
       "title": "Batman & the Monster Men #4",
       "last_updated": "1782711691",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/lqyekvpaxyd"
       }
     },
-    "006": {
+    "10": {
       "title": "Batman & the Monster Men #5",
       "last_updated": "1782711695",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/xny8nzlvpyb"
       }
     },
-    "007": {
+    "11": {
       "title": "Batman & the Monster Men #6",
       "last_updated": "1782711715",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/bp45v8dpxy5"
       }
     },
-    "008": {
+    "12": {
       "title": "Batman and the Mad Monk #1",
       "last_updated": "1782711709",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/m9yxpvgrm4q"
       }
     },
-    "009": {
+    "13": {
       "title": "Batman and the Mad Monk #2",
       "last_updated": "1782711716",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/9p4no2lww7n"
       }
     },
-    "010": {
+    "14": {
       "title": "Batman and the Mad Monk #3",
       "last_updated": "1782711729",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/dl7ppqze87o"
       }
     },
-    "011": {
+    "15": {
       "title": "Batman and the Mad Monk #4",
       "last_updated": "1782711732",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/md7opljwayp"
       }
     },
-    "012": {
+    "16": {
       "title": "Batman and the Mad Monk #5",
       "last_updated": "1782711732",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/na7kprwmk48"
       }
     },
-    "013": {
+    "17": {
       "title": "Batman and the Mad Monk #6",
       "last_updated": "1782711744",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/vj4jp3wk548"
       }
     },
-    "014": {
+    "18": {
       "title": "The Man Who Laughs",
       "last_updated": "1782860203",
       "groups": {
