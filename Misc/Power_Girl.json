@@ -5,6 +5,34 @@
   "author": "Various",
   "cover": "https://i.imgur.com/5tFyyJ1.jpeg",
   "chapters": {
+    "0.1977": {
+      "title": "Showcase #97",
+      "last_updated": "178271184",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgur/chapter/3wEeUnB"
+      }
+    },
+    "0.1978": {
+      "title": "Showcase #98",
+      "last_updated": "178271184",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgur/chapter/f5qNOHd"
+      }
+    },
+    "0.1979": {
+      "title": "Showcase #99",
+      "last_updated": "178271184",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgur/chapter/NxfpVgL"
+      }
+    },
+    "0.1987": {
+      "title": "Secret Origins #11 (1985)",
+      "last_updated": "178271184",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgur/chapter/Qskjwzp"
+      }
+    },
     "1": {
       "title": "JSA: Classified #1 - Power Trip (Part 1)",
       "last_updated": "178271184",
@@ -66,6 +94,62 @@
       "last_updated": "1782711841",
       "groups": {
         "SkywayOctane": "/proxy/api/imgur/chapter/JdNoSfO"
+      }
+    },
+    "10": {
+      "title": "Power Girl #1 (2009)",
+      "last_updated": "1796444684",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/md7o6d5w97p"
+      }
+    },
+    "12": {
+      "title": "Power Girl #3 (2009)",
+      "last_updated": "1796444688",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/na7k325mmy8"
+      }
+    },
+    "11": {
+      "title": "Power Girl #2 (2009)",
+      "last_updated": "1796444700",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/5xy2wxna8yl"
+      }
+    },
+    "13": {
+      "title": "Power Girl #4 (2009)",
+      "last_updated": "1796444701",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/wl7lel5go4x"
+      }
+    },
+    "14": {
+      "title": "Power Girl #5 (2009)",
+      "last_updated": "1796444713",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/ej7mgjvwj7d"
+      }
+    },
+    "15": {
+      "title": "Power Girl #6 (2009)",
+      "last_updated": "1796444715",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/pg73z26g34r"
+      }
+    },
+    "17": {
+      "title": "Power Girl #8 (2010)",
+      "last_updated": "1796444726",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/qb4zalmevyj"
+      }
+    },
+    "16": {
+      "title": "Power Girl #7 (2010)",
+      "last_updated": "1796444728",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/qe4gozpjbyj"
       }
     }
   }
