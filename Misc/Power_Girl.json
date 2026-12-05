@@ -1,13 +1,13 @@
 {
   "title": "Power Girl",
-  "description": "",
+  "description": "Power Girl (real name Kara Zor-L, also known as Karen Starr) is a fictional DC Comics superheroine, making her first appearance in All Star Comics #58 (January/February 1976). Power Girl is the cousin of DC’s flagship hero Superman, but from an alternate universe in the fictional multiverse in which DC Comics stories are set. Originally hailing from the world of Earth-Two, first envisioned as the home of DC’s wartime heroes as published in 1940s comic books, Power Girl becomes stranded on the main universe where DC stories are set, and becomes acquainted with that world’s Superman and her own counterpart, Supergirl.",
   "artist": "Various",
   "author": "Various",
-  "cover": "https://cdn.imgchest.com/files/a82299887b1b.jpg",
+  "cover": "https://i.imgur.com/5tFyyJ1.jpeg",
   "chapters": {
     "1": {
       "title": "JSA: Classified #1 - Power Trip (Part 1)",
-      "last_updated": "1782711841",
+      "last_updated": "178271184",
       "groups": {
         "SkywayOctane": "/proxy/api/imgur/chapter/lRR439Z"
       }
@@ -31,6 +31,41 @@
       "last_updated": "1782711841",
       "groups": {
         "SkywayOctane": "/proxy/api/imgur/chapter/91piPzM"
+      }
+    },
+     "5": {
+      "title": "Supergirl #12",
+      "last_updated": "1782711841",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgur/chapter/ItQ1TTQ"
+      }
+    },
+    "6": {
+      "title": "Terra #1",
+      "last_updated": "1782711841",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgur/chapter/cpGVweU"
+      }
+    },
+    "7": {
+      "title": "Terra #2",
+      "last_updated": "1782711841",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgur/chapter/S3rqz4d"
+      }
+    },
+    "8": {
+      "title": "Terra #3",
+      "last_updated": "1782711841",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgur/chapter/lSlCnw"
+      }
+    },
+    "9": {
+      "title": "Terra #4",
+      "last_updated": "1782711841",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgur/chapter/JdNoSfO"
       }
     }
   }
