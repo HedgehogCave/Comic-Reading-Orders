@@ -5,119 +5,88 @@
   "author": "Geoff Johns, Amanda Conner",
   "cover": "https://i.imgur.com/5tFyyJ1.jpeg",
   "chapters": {
-    "0.1977": {
+    "0": {
       "title": "Showcase #97",
       "last_updated": "178271184",
       "groups": {
         "SkywayOctane": "/proxy/api/imgur/chapter/3wEeUnB"
       }
     },
-    "0.1978": {
+    "0.1": {
       "title": "Showcase #98",
       "last_updated": "178271184",
       "groups": {
         "SkywayOctane": "/proxy/api/imgur/chapter/f5qNOHd"
       }
     },
-    "0.1979": {
+    "0.2": {
       "title": "Showcase #99",
       "last_updated": "178271184",
       "groups": {
         "SkywayOctane": "/proxy/api/imgur/chapter/NxfpVgL"
       }
     },
-    "0.1987": {
+    "0.5": {
       "title": "Secret Origins #11 (1985)",
       "last_updated": "178271184",
       "groups": {
         "SkywayOctane": "/proxy/api/imgur/chapter/Qskjwzp"
       }
     },
-    "1": {
-      "title": "JSA: Classified #1 - Power Trip (Part 1)",
-      "last_updated": "178271184",
-      "groups": {
-        "SkywayOctane": [
-          "https://imgur.com/5tFyyJ1",
-          "https://imgur.com/MHkWQ9q",
-          "https://imgur.com/mQoT0mJ",
-          "https://imgur.com/Ht5UGkC",
-          "https://imgur.com/nEIMwQU",
-          "https://imgur.com/3CwsEZG",
-          "https://imgur.com/VenDM8V",
-          "https://imgur.com/tEy4s5S",
-          "https://imgur.com/NKOUY9w",
-          "https://imgur.com/55Xgyha",
-          "https://imgur.com/vlboRNu",
-          "https://imgur.com/y31xmGu",
-          "https://imgur.com/AT4tyFD",
-          "https://imgur.com/8Mm3dPZ",
-          "https://imgur.com/aUDcHoo",
-          "https://imgur.com/3dGKNWQ",
-          "https://imgur.com/8rpEzl0",
-          "https://imgur.com/aj1rr46",
-          "https://imgur.com/xxQtrBp",
-          "https://imgur.com/csLAbkg",
-          "https://imgur.com/p2dKKM4",
-          "https://imgur.com/ZyCq7dU",
-          "https://imgur.com/sGyqNmZ"
-        ]
-      }
-    },
-    "2": {
-      "title": "JSA: Classified #2 - Power Trip (Part 2)",
-      "last_updated": "1782711841",
-      "groups": {
-        "SkywayOctane": "/proxy/api/imgur/chapter/ukD4eJg"
-      }
-    },
-    "3": {
-      "title": "JSA: Classified #3 - Power Trip (Part 3)",
-      "last_updated": "1782711841",
-      "groups": {
-        "SkywayOctane": "/proxy/api/imgur/chapter/2y9Dray"
-      }
-    },
-    "4": {
-      "title": "JSA: Classified #4 - Power Trip (Part 4)",
-      "last_updated": "1782711841",
-      "groups": {
-        "SkywayOctane": "/proxy/api/imgur/chapter/91piPzM"
-      }
-    },
-     "5": {
-      "title": "Supergirl #12",
-      "last_updated": "1782711841",
-      "groups": {
-        "SkywayOctane": "/proxy/api/imgur/chapter/ItQ1TTQ"
-      }
-    },
-    "6": {
-      "title": "Terra #1",
-      "last_updated": "1782711841",
-      "groups": {
-        "SkywayOctane": "/proxy/api/imgur/chapter/cpGVweU"
-      }
-    },
     "7": {
       "title": "Terra #2",
-      "last_updated": "1782711841",
+      "last_updated": "1796522311",
       "groups": {
-        "SkywayOctane": "/proxy/api/imgur/chapter/S3rqz4d"
-      }
-    },
-    "8": {
-      "title": "Terra #3",
-      "last_updated": "1782711841",
-      "groups": {
-        "SkywayOctane": "/proxy/api/imgur/chapter/lSlCnw"
+        "SkywayOctane": "/proxy/api/imgchest/chapter/agyvmazkzy8"
       }
     },
     "9": {
       "title": "Terra #4",
-      "last_updated": "1782711841",
+      "last_updated": "1796522316",
       "groups": {
-        "SkywayOctane": "/proxy/api/imgur/chapter/JdNoSfO"
+        "SkywayOctane": "/proxy/api/imgchest/chapter/9249o5xra4n"
+      }
+    },
+    "6": {
+      "title": "Terra #1",
+      "last_updated": "1796522317",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/ne7b8ogmv75"
+      }
+    },
+    "8": {
+      "title": "Terra #3",
+      "last_updated": "1796522317",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/9p4n5mg9l4n"
+      }
+    },
+    "2": {
+      "title": "JSA - Classified #2",
+      "last_updated": "1796522526",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/9249o5x6v4n"
+      }
+    },
+    "3": {
+      "title": "JSA - Classified #3",
+      "last_updated": "1796522526",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/m9yxzlx6m7q"
+      }
+    },
+    "4": {
+      "title": "JSA - Classified #4",
+      "last_updated": "1796522529",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/9p4n5mgrw4n"
+      }
+    },
+    "1": {
+      "title": "JSA - Classified #1",
+      "last_updated": "1796522540",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/dl7pxwg384o"
       }
     },
     "10": {
