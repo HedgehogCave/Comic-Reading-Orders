@@ -5,13 +5,6 @@
   "author": "Various",
   "cover": "https://cdn.imgchest.com/files/a82299887b1b.jpg",
   "chapters": {
-    "0": {
-      "title": "Detective Comics #27",
-      "last_updated": "1782711841",
-      "groups": {
-        "SkywayOctane": "/proxy/api/gdrive/chapter/1JSlxbtdhe01mmHzJ-3k1jAeF3l98_1ru?usp=sharing"
-      }
-    },
     "1": {
       "title": "Batman: Year One",
       "last_updated": "1782711841",
@@ -234,6 +227,48 @@
       "last_updated": "1796798696",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/a846vnako7x"
+      }
+    },
+    "26": {
+      "title": "Batman - Legends of the Dark Knight #7 (1990)",
+      "last_updated": "1796801441",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/5xy2w5p58yl"
+      }
+    },
+    "37": {
+      "title": "Batman - Legends of the Dark Knight #18 (1991)",
+      "last_updated": "1796801525",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/9rydv959nyk"
+      }
+    },
+    "35": {
+      "title": "Batman - Legends of the Dark Knight #16 (1991)",
+      "last_updated": "1796801530",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/6eyrpkgk64p"
+      }
+    },
+    "36": {
+      "title": "Batman - Legends of the Dark Knight #17 (1991)",
+      "last_updated": "1796801530",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/ej7mgpmpj7d"
+      }
+    },
+    "38": {
+      "title": "Batman - Legends of the Dark Knight #19 (1991)",
+      "last_updated": "1796801532",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/pg73za9a34r"
+      }
+    },
+    "39": {
+      "title": "Batman - Legends of the Dark Knight #20 (1991)",
+      "last_updated": "1796801558",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/qb4za292vyj"
       }
     }
   }
