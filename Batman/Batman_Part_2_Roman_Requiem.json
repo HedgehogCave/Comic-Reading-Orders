@@ -1,66 +1,57 @@
 {
-  "title": "Batman Part 2 - Roman Requiem",
-  "description": "",
+  "title": "Batman: The Long Halloween",
+  "description": "A new killer stalks the holiday nights of Gotham City. Batman, Captain Jim Gordon, and District Attorney Harvey Dent form an uneasy alliance, their investigation focused on dismantling the empire of mobster Carmine Falcone. As their pressure mounts, a figure known only as Holiday begins systematically executing Falcone’s associates. This campaign of fear draws out other players: The Joker seizes the chaos for his own amusement, while the enigmatic Catwoman moves through the shadows with her own agenda. The city’s organized crime structure fractures under the dual assault of relentless law and unpredictable murder.",
   "artist": "Jeph Loeb",
   "author": "Tim Sale",
-  "cover": "",
+  "cover": "https://cdn.imgchest.com/files/5057ed2547ad.jpg",
   "chapters": {
     "02": {
-      "title": "Haunted Knight - Fears #2",
-      "last_updated": "1795633327",
+      "title": "The Long Halloween #2 - Thanksgiving",
+      "last_updated": "1797917057",
       "groups": {
-        "SkywayOctane": "/proxy/api/imgchest/chapter/pg73z5dwo4r"
+        "SkywayOctane": "/proxy/api/imgchest/chapter/gyvdzdeo9y8"
       }
     },
     "03": {
-      "title": "Haunted Knight - Fears #3",
-      "last_updated": "1795633331",
+      "title": "The Long Halloween #3 - Christmas",
+      "last_updated": "1797917053",
       "groups": {
-        "SkywayOctane": "/proxy/api/imgchest/chapter/ljyqnrazxy2"
-      }
-    },
-    "04": {
-      "title": "Haunted Knight - Madness #1",
-      "last_updated": "1795633332",
-      "groups": {
-        "SkywayOctane": "/proxy/api/imgchest/chapter/6eyrpma8l4p"
+        "SkywayOctane": "/proxy/api/imgchest/chapter/p45xkxd9275"
       }
     },
     "01": {
-      "title": "Haunted Knight - Fears #1",
-      "last_updated": "1795633339",
+      "title": "The Long Halloween #1 - Crime",
+      "last_updated": "1797917097",
       "groups": {
-        "SkywayOctane": "/proxy/api/imgchest/chapter/9rydv6qa6yk"
-      }
-    },
-    "07.5": {
-      "title": "Haunted Knight - Gallery",
-      "last_updated": "1795633362",
-      "groups": {
-        "SkywayOctane": "/proxy/api/imgchest/chapter/9249op2g84n"
+        "SkywayOctane": "/proxy/api/imgchest/chapter/24apxpkb34l"
       }
     },
     "06": {
-      "title": "Haunted Knight - Madness #3",
-      "last_updated": "1795633365",
+      "title": "The Long Halloween #6 - St. Patrick's Day",
+      "last_updated": "1797917091",
       "groups": {
-        "SkywayOctane": "/proxy/api/imgchest/chapter/m9yxz89267q"
+        "SkywayOctane": "/proxy/api/imgchest/chapter/p4negelbz4n"
       }
     },
-    "09": {
-      "title": "The Long Halloween #2 - Thanksgiving",
-      "last_updated": "1795633414",
+    "05": {
+      "title": "The Long Halloween #5 - Valentine's Day",
+      "last_updated": "1797917069",
       "groups": {
-        "SkywayOctane": "/proxy/api/imgchest/chapter/md7o6qael7p"
+        "SkywayOctane": "/proxy/api/imgchest/chapter/9yxkxkgo37q"
       }
-     },
-    "10": {
-      "title": "The Long Halloween test 2",
-      "last_updated": "1795633414",
+    },
+    "07": {
+      "title": "The Long Halloween #7 - April Fool's Day",
+      "last_updated": "1797917086",
       "groups": {
-        "SkywayOctane": [
-          "https://img.batcave.biz/img/10/9219/59640/1-ee4c3592de43a8fafeeb7b0a975263e6.jpg?s=7uqv0Cn7M5Nv8Gwv3CUewA"
-        ]
+        "SkywayOctane": "/proxy/api/imgchest/chapter/249zxzjq2yn"
+      }
+    },
+    "08": {
+      "title": "The Long Halloween #8 - Mother's Day",
+      "last_updated": "1797917095",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/l7pjgjzo67o"
       }
     }
   }
