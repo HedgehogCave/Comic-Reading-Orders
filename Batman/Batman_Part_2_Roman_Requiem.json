@@ -19,6 +19,13 @@
         "SkywayOctane": "/proxy/api/imgchest/chapter/p45xkxd9275"
       }
     },
+    "04": {
+      "title": "The Long Halloween #4 - New Year's Eve",
+      "last_updated": "1797988163",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/eyrgrgb6g4p"
+      }
+    },
     "01": {
       "title": "The Long Halloween #1 - Crime",
       "last_updated": "1797917097",
@@ -31,6 +38,13 @@
       "last_updated": "1797917091",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/p4negelbz4n"
+      }
+    },
+    "09": {
+      "title": "The Long Halloween #9 - Father's Day",
+      "last_updated": "1797988158",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/ryd5l5del4k"
       }
     },
     "05": {
@@ -52,6 +66,41 @@
       "last_updated": "1797917095",
       "groups": {
         "SkywayOctane": "/proxy/api/imgchest/chapter/l7pjgjzo67o"
+      }
+    },
+    "10": {
+      "title": "The Long Halloween #10 - Independence Day",
+      "last_updated": "1797988148",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/a7kzxzg5b78"
+      }
+    },
+    "11": {
+      "title": "The Long Halloween #11 - Roman Holiday",
+      "last_updated": "1797988149",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/xy2pzpjn97l"
+      }
+    },
+    "12": {
+      "title": "The Long Halloween #12 - Labor Day",
+      "last_updated": "1797988198",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/p45xkxrnq75"
+      }
+    },
+    "13.5": {
+      "title": "The Long Halloween TPB Extras",
+      "last_updated": "1797988212",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/e4gdvd38j4j"
+      }
+    },
+    "13": {
+      "title": "The Long Halloween #13 - Punishment",
+      "last_updated": "1797988225",
+      "groups": {
+        "SkywayOctane": "/proxy/api/imgchest/chapter/b4z969brd7j"
       }
     }
   }
