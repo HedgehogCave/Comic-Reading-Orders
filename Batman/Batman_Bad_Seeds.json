@@ -1,0 +1,44 @@
+{
+  "title": "Batman: Bad Seeds",
+  "description": "Gotham City faces a high-stakes political and magical upheaval as a newly elected mayor, Pamela Isley, is starved of allies and pushes a drastic plan to reshape the city by daylight. The narrative centers on a power grab that threatens the very balance of power in Gotham, with rivals scrambling to respond while the city teeters on the brink of catastrophe. Personal loyalties are tested as certain factions fracture under the pressure of impending transformation. The story threads political intrigue with arcane threats, building a tense atmosphere of looming daylight-based destabilization. It remains focused on the consequences of bold leadership decisions and the precarious nature of power in a city already marked by danger.",
+  "artist": "Various",
+  "author": "Various",
+  "cover": "",
+  "chapters": {
+    "04": {
+      "title": "Batgirl #23",
+      "last_updated": "1798001968",
+      "groups": {
+        "HedgehogCave": "/proxy/api/imgchest/chapter/e7bwgwzeg75"
+      }
+    },
+    "01": {
+      "title": "Poison Ivy #47",
+      "last_updated": "1798001969",
+      "groups": {
+        "HedgehogCave": "/proxy/api/imgchest/chapter/9yxkxka667q"
+      }
+    },
+    "05": {
+      "title": "Batman Bad Seeds - Gotham Central #1",
+      "last_updated": "1798001986",
+      "groups": {
+        "HedgehogCave": "/proxy/api/imgchest/chapter/l7pjgjmlj7o"
+      }
+    },
+    "02": {
+      "title": "Batman Bad Seeds - Sunset #1",
+      "last_updated": "1798001992",
+      "groups": {
+        "HedgehogCave": "/proxy/api/imgchest/chapter/p4negedr54n"
+      }
+    },
+    "06": {
+      "title": "Batman Bad Seeds - Gotham General #1",
+      "last_updated": "1798001997",
+      "groups": {
+        "HedgehogCave": "/proxy/api/imgchest/chapter/a7kzxzl9w78"
+      }
+    }
+  }
+}
