@@ -39,6 +39,41 @@
       "groups": {
         "HedgehogCave": "/proxy/api/imgchest/chapter/a7kzxzl9w78"
       }
+    },
+    "07": {
+      "title": "Batwoman #7",
+      "last_updated": "1798007359",
+      "groups": {
+        "HedgehogCave": "/proxy/api/imgchest/chapter/a7kzxzb9w78"
+      }
+    },
+    "08": {
+      "title": "Detective Comics #1113",
+      "last_updated": "1798007360",
+      "groups": {
+        "HedgehogCave": "/proxy/api/imgchest/chapter/l7pjgjolj7o"
+      }
+    },
+    "03": {
+      "title": "Batman #13",
+      "last_updated": "1798007362",
+      "groups": {
+        "HedgehogCave": "/proxy/api/imgchest/chapter/xy2pzp6r37l"
+      }
+    },
+    "10": {
+      "title": "Nightwing #142",
+      "last_updated": "1798007375",
+      "groups": {
+        "HedgehogCave": "/proxy/api/imgchest/chapter/j4jdodbx948"
+      }
+    },
+    "11": {
+      "title": "Harley Quinn #66",
+      "last_updated": "1798007387",
+      "groups": {
+        "HedgehogCave": "/proxy/api/imgchest/chapter/ryd5l5bg64k"
+      }
     }
   }
 }
